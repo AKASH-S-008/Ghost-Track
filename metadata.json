@@ -1,0 +1,6 @@
+{
+  "name": "GhostTrack",
+  "description": "Finding Vessels That Go Dark. AI-powered maritime surveillance platform by Team VISION AQUA supporting UN SDG 14: Life Below Water.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
